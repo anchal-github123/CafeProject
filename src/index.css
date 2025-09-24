@@ -1,1 +1,42 @@
 @import "tailwindcss";
+  
+html{
+  scroll-behavior: smooth;
+}
+
+:root {
+  --bg: #1B1B1B;
+  --panel: #111111;
+  --text: #FFFFFF;
+  --text-muted: #B5B5B5;
+  --accent: #C9A23A;
+  --accent-hover: #B78B2E;
+  --border: #2A2A2A;
+}
+@font-face {
+  font-family: "Harmond";
+   src: url('../src/fonts/Harmond-SemiBoldCondensed.otf') format('truetype');
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+
+}
+
+
+h1, h2, h3 {
+  color: var(--text);
+  font-family: 'Harmond', sans-serif;
+
+}
+
+p {
+  color: var(--text-muted);
+}
+
+/* @theme{
+  --font-heading : "Harmond", serif;"
+  --font-para:"inter";
+
+} */
