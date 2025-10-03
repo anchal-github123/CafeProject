@@ -18,14 +18,14 @@ export const navdata=[
   },
   {
     "name": "PHOTOS",
-    "url": "/photos"
+    "url": "/Photos"
   },
   {
     "name": "ABOUT US",
-    "url": "/about-us"
+    "url": "/About"
   },
   {
     "name": "CONTACT US",
-    "url": "/contact-us"
+    "url": "/contact"
   }
 ]

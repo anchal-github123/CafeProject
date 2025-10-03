@@ -4,7 +4,6 @@ import { useState } from "react"
 import { Menu, X  } from 'lucide-react';
 // import motion for animation
 import {  motion,AnimatePresence  } from "motion/react"
-
 export default function MobileNav({navdata}) {
 // usestate for mobileviw nav 
   const [isMobileNavOpen,setIsMobileNavOpen]=useState(false)
@@ -16,6 +15,7 @@ export default function MobileNav({navdata}) {
     <>
 {/* menu icon toggle for mobile view................................ */}
 <motion.div
+className=""
 animate={{rotate:isMobileNavOpen?180:0}}
 transition={{duration:0.3}}
  onClick={handelmobileNav}>
@@ -34,7 +34,8 @@ transition={{duration:0.3}}
     exit={{x:100,opacity:0}}
     transition={{duration:0.4, ease:"easeInOut"}}
     
-    className="absolute top-20 left-0 w-full bg-white/5 drop-shadow-2xl z-50 lg:hidden">
+  className="absolute top-20 left-0 w-full drop-shadow-2xl z-50 lg:hidden 
+             bg-white/10 backdrop-blur-md border border-white/20 rounded-xl">
       <ul className="flex flex-col gap-5 p-6">
    {
     navdata.map((navitem,ind)=>

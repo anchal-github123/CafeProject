@@ -1,4 +1,4 @@
-import logo from "../../public/logo.svg"
+import logo from "/logo.svg"
 import { NavLink } from "react-router-dom"
 // import navdata from utility............
 import { navdata } from "../utility/navbardata"
@@ -6,7 +6,8 @@ import { navdata } from "../utility/navbardata"
 import MobileNav from "./MobileNav"
 export default function Navbar() {
  return (
-   <header className="relative z-50 flex  items-center justify-between py-2 w-full">
+   <header className="firstpart">
+   <div className="relative z-50 flex  items-center justify-between py-2 w-full max-w-7xl m-auto px-3">
    {/* logo */}
    <div className="flex items-center justify-center mt-2 ">
     <img src={logo} alt="logo" height={65} width={65}></img>
@@ -31,6 +32,7 @@ export default function Navbar() {
 {/* Mobile View Navbar................................................ */}
 <div className="lg:hidden">
   <MobileNav navdata={navdata} />
+</div>
 </div>
 </header>
 
