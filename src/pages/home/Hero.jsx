@@ -6,7 +6,7 @@ import drink1 from "../../assets/c93c08cb77ebd9c102e2d9d4b68b67a3b28e358c.jpg";
 import ImagechangeFun from "../../components/ImagechangeFun";
 import { slides } from "../../utility/imageSlidedata";
 import Button from "../../components/Button";
-import TextAnimation from "../../animations/textAnimation";
+import TextAnimation from "../../animations/TextAnimation";
 import FadeInLeft from "../../animations/FadeInLeft";
 import FadeInRight from "../../animations/FadeInRight";
 export default function Hero() {
